@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="showText">
+      <p>Text successfully copied to clipboard</p>
+    </div>
+    <div class="container">
+      <h1>Password Generator</h1>
+      <div class="showPassInput">
+        <input type="text" class="showPass" readonly />
+        <div class="showHide">
+          <i class="ri-eye-off-line"></i>
+        </div>
+        <div class="copy">
+          <i class="ri-file-copy-line"></i>
+        </div>
+      </div>
+      <input type="range" name="range" id="range" value="6" min="1" max="30" />
+      <div class="row">
+        <h2>Password Length</h2>
+        <p>5</p>
+      </div>
+      <div class="row">
+        <label for="lowercase">Includes Lowercase letters(a-z) </label>
+        <input type="checkbox" name="lowercase" id="lowercase" checked />
+      </div>
+      <div class="row">
+        <label for="uppercase">Includes uppercase letters(A-Z)</label>
+        <input type="checkbox" name="uppercase" id="uppercase" />
+      </div>
+      <div class="row">
+        <label for="number">Includes numbers(0-9)</label>
+        <input type="checkbox" name="number" id="number" />
+      </div>
+      <div class="row">
+        <label for="symbol">Includes symbol(@-*)</label>
+        <input type="checkbox" name="symbol" id="symbol" />
+      </div>
+
+      <button type="button">Generate Password</button>
+    </div>
+    <div class="pastpass"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

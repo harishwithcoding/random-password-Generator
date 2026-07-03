@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(45deg, rgb(128, 65, 75), rgb(63, 127, 237));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  flex-direction: column;
+}
+
+.container {
+  border: 0.5px solid white;
+  padding: 20px 28px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 4px 4px 14px rgb(22, 22, 22);
+}
+
+.container h1 {
+  font-size: 2.8rem;
+}
+
+.container .showPassInput {
+  display: flex;
+  background-color: #fff;
+  align-items: center;
+  border-radius: 0.5rem;
+  justify-content: space-between;
+}
+
+.showPassInput i {
+  color: black;
+  font-size: 1.5rem;
+  margin-right: 10px;
+}
+
+.container input.showPass {
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  background-color: white;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  width: 80%;
+}
+
+.container .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.row h2,
+label {
+  font-weight: 400;
+  font-size: 1.3rem;
+}
+
+.row p {
+  font-size: 1.3rem;
+}
+
+.row label {
+  cursor: pointer;
+}
+
+.row input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.container button {
+  background-color: rgb(73, 73, 255);
+  padding: 10px 20px;
+  color: white;
+  font-size: 1.4rem;
+  border: none;
+  outline: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.container button:hover {
+  background-color: rgb(53, 53, 245);
+}
+
+.container button:active {
+  scale: 0.95;
+}
+
+.pastpass {
+  display: flex;
+  margin-top: 2rem;
+  gap: 1rem;
+}
+
+.pastpass p {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.showText {
+  background-color: rgb(1, 186, 1);
+  padding: 10px 20px;
+  position: absolute;
+  top: -50px;
+  transition: all 0.2s ease;
+  border-radius: 10px;
+}
+
+.showText p {
+  font-size: 1.3rem;
+}
